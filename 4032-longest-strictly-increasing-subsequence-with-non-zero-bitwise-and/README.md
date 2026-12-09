@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Binary Search`, `Bit Manipulation`, `Enumeration` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.4 MB |
-| **Synced** | 2026-12-09T19:40:48.199Z |
+| **Memory** | 8.3 MB |
+| **Synced** | 2026-12-09T19:55:22.102Z |
 
 ## Links
 
