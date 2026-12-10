@@ -6,8 +6,8 @@
 | **Tags** | `Tree`, `Depth-First Search`, `Binary Tree` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.4 MB |
-| **Synced** | 2026-12-10T07:35:33.179Z |
+| **Memory** | 8.7 MB |
+| **Synced** | 2026-12-10T07:36:44.135Z |
 
 ## Links
 
