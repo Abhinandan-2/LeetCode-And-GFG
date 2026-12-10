@@ -4,7 +4,7 @@ class Solution {
     }
 public:
     vector<string> reorderLogFiles(vector<string>& a) {
-        sort(a.begin(),a.end(),[&](string x,string y){
+        stable_sort(a.begin(),a.end(),[&](string x,string y){
             int in1 = -1 , in2= -1;
             for(int i=0;i<x.size();i++) if(x[i]==' '){
                 in1 = i;

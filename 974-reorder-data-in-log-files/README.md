@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `String`, `Sorting` |
 | **Language** | cpp |
-| **Runtime** | 0 ms |
-| **Memory** | 8.4 MB |
-| **Synced** | 2026-12-10T08:02:12.562Z |
+| **Runtime** | 1 ms |
+| **Memory** | 9 MB |
+| **Synced** | 2026-12-10T08:04:05.854Z |
 
 ## Links
 
