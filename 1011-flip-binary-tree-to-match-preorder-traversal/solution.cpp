@@ -18,11 +18,11 @@ class Solution {
         vector<int> next , nextR;
         if(!a->right){
             v.erase(v.begin());
-            return findSwaps(a->left,next,ans);
+            return findSwaps(a->left,v,ans);
         }
         if(!a->left){
             v.erase(v.begin());
-            return findSwaps(a->right,next,ans);
+            return findSwaps(a->right,v,ans);
         }
         if(n<3) return false;
         if(v[1]==a->left->val){

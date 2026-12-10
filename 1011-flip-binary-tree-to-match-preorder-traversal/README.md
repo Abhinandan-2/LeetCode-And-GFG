@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Tree`, `Depth-First Search`, `Binary Tree` |
 | **Language** | cpp |
-| **Runtime** | 1 ms |
-| **Memory** | 8.6 MB |
-| **Synced** | 2026-12-10T07:32:12.773Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8.4 MB |
+| **Synced** | 2026-12-10T07:35:33.179Z |
 
 ## Links
 
