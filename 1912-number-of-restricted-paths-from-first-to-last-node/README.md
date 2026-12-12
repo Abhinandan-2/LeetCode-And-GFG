@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Dynamic Programming`, `Graph Theory`, `Topological Sort`, `Heap (Priority Queue)`, `Shortest Path`, `Dijkstra's Algorithm` |
 | **Language** | cpp |
-| **Runtime** | 0 ms |
-| **Memory** | 8.9 MB |
-| **Synced** | 2026-12-12T18:33:15.641Z |
+| **Runtime** | 1 ms |
+| **Memory** | 8.8 MB |
+| **Synced** | 2026-12-12T18:34:27.043Z |
 
 ## Links
 
