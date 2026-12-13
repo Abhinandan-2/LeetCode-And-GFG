@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | _None_ |
 | **Language** | cpp |
-| **Runtime** | 14 ms |
-| **Memory** | 21.4 MB |
-| **Synced** | 2026-12-13T10:03:11.133Z |
+| **Runtime** | 12 ms |
+| **Memory** | 21.6 MB |
+| **Synced** | 2026-12-13T10:06:49.780Z |
 
 ## Links
 
