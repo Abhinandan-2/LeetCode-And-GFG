@@ -17,9 +17,14 @@ public:
             mx = 0;
             for(int j=i+1;j<n;j++){
                 diff = abs(a[j]-a[i]);
-                if((diff<len&&isPrime[diff]==0)||prime.find(diff)!=prime.end()||findPrime(diff)){
+                if(diff<len){
+                    if(isPrime[diff]==0) mx = max(mx,ans[j]);
+                    continue;
+                }
+                if(prime.find(diff)!=prime.end()) mx = max(mx,ans[j]);
+                else if (findPrime(diff)){
                     mx = max(mx,ans[j]);
-                    if(prime.find(diff)==prime.end()) prime.insert(diff);
+                    prime.insert(diff);
                 }
             }
             ans[i] += mx;
