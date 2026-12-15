@@ -4,8 +4,8 @@ public:
         int n = a.size() , len = b.size() , j , in , ans =0 ;
         unordered_map<int,int> m;
         stack<int> s;
-        m[1]= 0;
         for(int i=0;i<len;i++) m[b[i]] = v[i];
+        m[1]= 0;
         for(int i=n-1;i>=0;i--){
             for(int k=0;k<n;k++){
                 if(a[k]==i){
@@ -26,8 +26,6 @@ public:
                 a.insert(a.begin(),s.top());
                 s.pop();
             }
-            for(auto &h:a) cout<<h<<" ";
-            cout<<endl;
         }
         return ans;
     }
