@@ -1,32 +1,32 @@
 class Solution {
 public:
     int sortArray(vector<int>& a, vector<int>& b, vector<int>& v) {
-        int n = a.size() , len = b.size() , j , in , ans =0 ;
+        int n = a.size() , len = b.size(),  ans =0 , val ;
         unordered_map<int,int> m;
-        stack<int> s;
+        map<vector<int>,int> dis;
+        set<pair<int,vector<int>>> s;
+        pair<int,vector<int>> p;
+        vector<int> inc(n);
+        for(int i=0;i<n;i++) inc[i] = i;
         for(int i=0;i<len;i++) m[b[i]] = v[i];
         m[1]= 0;
-        for(int i=n-1;i>=0;i--){
-            for(int k=0;k<n;k++){
-                if(a[k]==i){
-                    in = k;
-                    break;
+        dis[a] = 0;
+        s.insert({0,a});
+        while(!s.empty()){
+            p = *s.begin();
+            s.erase(s.begin());
+            if(p.second==inc) return p.first;
+            for(int i=1;i<n;i++){
+                val = at[i];
+                at.erase(at.begin()+i);
+                at.insert(at.begin(),val);
+                if(!dis.count(at)||dis[at]>p.first+m[i+1]){
+                    s.erase({dis[at],at});
+                    dis[at] = p.first+m[i+1];
+                    s.insert({dis[at],at});
                 }
             }
-            if(in==i) continue;
-            j = i;
-            if(!m.count(in+1)||!m.count(i+1)) return -1;
-            ans += (m[in+1]+ m[i+1]);
-            while(j>in){
-                s.push(a[j]);
-                a.erase(a.begin()+j);
-                j--;
-            }
-            while(!s.empty()){
-                a.insert(a.begin(),s.top());
-                s.pop();
-            }
         }
-        return ans;
+        return -1;
     }
 };
