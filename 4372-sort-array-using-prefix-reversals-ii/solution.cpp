@@ -19,11 +19,11 @@ public:
             for(auto &k:at) cout<<k<<" ";
             cout<<endl;
             if(p.second==inc) return p.first;
-            for(int i=1;i<n;i++) if(m.count(i+1)) {
+            for(int i=1;i<n;i++) {
                 val = at[i];
                 at.erase(at.begin()+i);
                 at.insert(at.begin(),val);
-                if(!dis.count(at)||dis[at]>p.first+m[i+1]){
+                if(m.count(i+1) && (!dis.count(at)||dis[at]>p.first+m[i+1])){
                     s.erase({dis[at],at});
                     dis[at] = p.first+m[i+1];
                     s.insert({dis[at],at});
