@@ -15,8 +15,11 @@ public:
         while(!s.empty()){
             p = *s.begin();
             s.erase(s.begin());
+            vector<int> &at = p.second;
+            for(auto &k:at) cout<<k<<" ";
+            cout<<endl;
             if(p.second==inc) return p.first;
-            for(int i=1;i<n;i++){
+            for(int i=1;i<n;i++) if(m.count(i+1)) {
                 val = at[i];
                 at.erase(at.begin()+i);
                 at.insert(at.begin(),val);
