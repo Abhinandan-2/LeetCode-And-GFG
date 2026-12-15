@@ -18,13 +18,16 @@ public:
             if(!m.count(in+1)||!m.count(i+1)) return -1;
             ans += (m[in+1]+ m[i+1]);
             while(j>in){
-                s.push(a[j--]);
-                a.pop_back();
+                s.push(a[j]);
+                a.erase(a.begin()+j);
+                j--;
             }
             while(!s.empty()){
                 a.insert(a.begin(),s.top());
                 s.pop();
             }
+            for(auto &h:a) cout<<h<<" ";
+            cout<<endl;
         }
         return ans;
     }
