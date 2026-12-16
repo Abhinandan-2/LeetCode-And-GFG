@@ -12,7 +12,7 @@ public:
                     len2 = i-1-en;
                     if(len1==1) ans = max(ans,len2+1);
                     if(len2==1) ans = max(ans,len1+1);
-                    if(len1>1&&len2>1&&(a[en]<=a[en+1]||a[en-1]<=a[en+1])) ans = max(ans,len1+len2);
+                    if(len1>1&&len2>1&&(a[en]<=a[en+2]||a[en-1]<=a[en+1])) ans = max(ans,len1+len2);
                     else ans = max({ans,len1+1,len2+1});
                     st = en+1;
                 }
@@ -25,7 +25,7 @@ public:
             len2 = n-1-en;
             if(len1==1) ans = max(ans,len2+1);
             if(len2==1) ans = max(ans,len1+1);
-            if(len1>1&&len2>1&&(a[en]<=a[en+1]||a[en-1]<=a[en+1])) ans = max(ans,len1+len2);
+            if(len1>1&&len2>1&&(a[en]<=a[en+2]||a[en-1]<=a[en+1])) ans = max(ans,len1+len2);
             else ans = max({ans,len1+1,len2+1});
         }
         return ans;
