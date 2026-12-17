@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Enumeration` |
 | **Language** | cpp |
-| **Runtime** | 1 ms |
+| **Runtime** | 0 ms |
 | **Memory** | 8.3 MB |
-| **Synced** | 2026-12-17T13:33:16.025Z |
+| **Synced** | 2026-12-17T13:34:22.512Z |
 
 ## Links
 

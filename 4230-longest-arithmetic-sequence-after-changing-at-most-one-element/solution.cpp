@@ -12,8 +12,9 @@ public:
         }
         res.push_back({st,n-1,n-st,diff});
         len = res.size();
+        if(len==1) return res[0][2];
         for(int i=0;i<len;i++){
-            ans = max(ans,res[i][2]);
+            ans = max(ans,res[i][2]+1);
             if(i+1>=len) continue;
             ans = max(ans,res[i][2]+1);
             if(res[i+1][2]>2) continue;
