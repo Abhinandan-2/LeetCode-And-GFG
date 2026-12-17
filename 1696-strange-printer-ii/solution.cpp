@@ -41,6 +41,7 @@ public:
                             v.insert(y[k]);
                         }
                     }
+                    y.clear();
                 }
             }
         }

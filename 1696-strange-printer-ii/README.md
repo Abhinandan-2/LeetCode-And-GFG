@@ -5,9 +5,9 @@
 | **Difficulty** | Hard |
 | **Tags** | `Array`, `Graph Theory`, `Topological Sort`, `Matrix`, `Directed Acyclic Graph` |
 | **Language** | cpp |
-| **Runtime** | 5 ms |
-| **Memory** | 10.8 MB |
-| **Synced** | 2026-12-17T08:11:25.389Z |
+| **Runtime** | 194 ms |
+| **Memory** | 76.4 MB |
+| **Synced** | 2026-12-17T08:29:00.590Z |
 
 ## Links
 
