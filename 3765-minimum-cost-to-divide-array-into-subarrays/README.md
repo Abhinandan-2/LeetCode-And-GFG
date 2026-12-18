@@ -5,9 +5,9 @@
 | **Difficulty** | Hard |
 | **Tags** | `Array`, `Dynamic Programming`, `Prefix Sum`, `Li Chao Tree` |
 | **Language** | cpp |
-| **Runtime** | 120 ms |
-| **Memory** | 48.9 MB |
-| **Synced** | 2026-12-18T14:20:12.361Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8.6 MB |
+| **Synced** | 2026-12-18T14:21:53.249Z |
 
 ## Links
 

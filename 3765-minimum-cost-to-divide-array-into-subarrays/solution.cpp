@@ -13,9 +13,7 @@ class Solution {
         dp[in] = ans;
         return dp[in];
     }
-    long long findCost(int st,int en,int cur,vector<int> &a,vector<int> &c,int k){
-        return  ((long long)a[en]+(k*cur))*(c[en]- (st==0? 0: c[st-1]) );
-    }
+    
 public:
     long long minimumCost(vector<int>& a, vector<int>& c, int k) {
         int n = a.size() ;
