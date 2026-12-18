@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Dynamic Programming`, `Backtracking`, `Bit Manipulation`, `Breadth-First Search`, `Bitmask` |
 | **Language** | cpp |
-| **Runtime** | 1 ms |
-| **Memory** | 8.5 MB |
-| **Synced** | 2026-12-18T15:45:15.351Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8.2 MB |
+| **Synced** | 2026-12-18T16:01:19.137Z |
 
 ## Links
 
