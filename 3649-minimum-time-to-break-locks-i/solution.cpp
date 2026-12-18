@@ -2,7 +2,7 @@ class Solution {
 public:
     int findMinimumTime(vector<int>& a, int k) {
         int n = a.size() , x = 1 , ans=0 ,p ,req,have;
-        set<int> s;
+        multiset<int> s;
         for(auto &i:a) s.insert(i);
         while(!s.empty()){
             p = *s.begin();
