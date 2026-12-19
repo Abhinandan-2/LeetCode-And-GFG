@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Greedy` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.4 MB |
-| **Synced** | 2026-12-19T08:54:12.667Z |
+| **Memory** | 8.1 MB |
+| **Synced** | 2026-12-19T08:55:56.113Z |
 
 ## Links
 
