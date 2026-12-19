@@ -2,13 +2,12 @@ class Solution {
 public:
     long long getMaxFunctionValue(vector<int>& a, long long k) {
         int n = a.size() , cir = 2 ,sz =0 , cur ;
-        long long sum = 0,res ,div,temp;
+        long long sum = 0,res =0,div,temp;
         vector<int> v(n,0);
         vector<long long> ans(n,-1);
         unordered_set<int> st , note;
         unordered_map<int,pair<long long,int>> m;
         for(int i=0;i<n;i++) if(v[i]==0){
-            // cout<<i<<" ";
             cur = i;
             while(v[cur]==0){
                 st.erase(cur);
@@ -33,12 +32,6 @@ public:
             for(auto &j:note) v[j] = 1;
             note.clear();
         }
-        // cout<<"ST - ";
-        // for(auto &i:st) cout<<i<<" ";
-        // cout<<endl;
-        // for(auto &i:v) cout<<i<<" ";
-        // cout<<endl<<" Cir - ";
-        // for(auto &i:m) cout<<i.first<<" "<<i.second.first<<" "<<i.second.second<<endl;
         for(auto i:st) if(ans[i]==-1) {
             temp = k+1;
             cur = i;
@@ -53,15 +46,14 @@ public:
                 cur = a[cur];
                 temp--;
             }
-            ans[i] = res;
-            res -= i;
-            i = a[i];
             while(ans[i]==-1){
+                ans[i] = res;
+                res -= i;
+                i = a[i];
                 res += cur;
                 cur = a[cur];
-                ans[i] = res;
-                i = a[i];
             }
+            res =0 ;
         }
         return *max_element(ans.begin(),ans.end());
     }
