@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Dynamic Programming`, `Bit Manipulation` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.7 MB |
-| **Synced** | 2026-12-19T18:04:11.104Z |
+| **Memory** | 8.6 MB |
+| **Synced** | 2026-12-19T18:05:39.793Z |
 
 ## Links
 
