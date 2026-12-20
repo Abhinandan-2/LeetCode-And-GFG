@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Hash Table`, `Math` |
 | **Language** | cpp |
-| **Runtime** | 0 ms |
-| **Memory** | 8.1 MB |
-| **Synced** | 2026-12-20T15:53:22.039Z |
+| **Runtime** | 25 ms |
+| **Memory** | 13.9 MB |
+| **Synced** | 2026-12-20T15:54:28.157Z |
 
 ## Links
 
