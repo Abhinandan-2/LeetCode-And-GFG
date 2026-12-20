@@ -6,8 +6,8 @@
 | **Tags** | `Math`, `Greedy` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 7.8 MB |
-| **Synced** | 2026-12-20T15:28:53.709Z |
+| **Memory** | 8 MB |
+| **Synced** | 2026-12-20T15:34:50.335Z |
 
 ## Links
 
