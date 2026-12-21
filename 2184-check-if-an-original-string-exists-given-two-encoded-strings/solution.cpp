@@ -1,23 +1,30 @@
 class Solution {
-    void findPossibility(string &a,unordered_map<int,vector<string>> &p1,string &cur,int in,int n,int len){
+    bool findPossibility(string &a,vector<vector<string>> &p1,string &cur,int in,int n,int len,int flag){
         // cout<<in<<" "<<len<<" "<<cur<<endl;
         if(in==n){
-            p1[len].push_back(cur);
-            return;
+            if(flag==0){
+                p1[len].push_back(cur);
+                return false;
+            }
+            for(int i=0;i<p1[len].size();i++){
+                if(isOk(cur,p1[len][i],0,0,0,0,cur.size(),p1[len][i].size())) return true;
+            }
+            return false;
+            
         }
         if(a[in]>='a'&&a[in]<='z'){
             int st = in;
             while(in<n&&(a[in]>='a'&&a[in]<='z')) in++;
             // cout<<in<<endl;
             cur += a.substr(st,in-st);
-            findPossibility(a,p1,cur,in,n,len+in-st);
+            if (findPossibility(a,p1,cur,in,n,len+in-st,flag)) return true;
             while(in-st>0){
                 // cout<<in-st<<" ";
                 cur.pop_back();
                 in--;
             }
             // cout<<endl;
-            return;
+            return false;
         }
         int first = a[in]-'0' , sec = -1 , th = -1;
         if(in+1<n&&a[in+1]>='0'&&a[in+1]<='9') sec = a[in+1]-'0';
@@ -25,44 +32,44 @@ class Solution {
         // cout<<first<<" "<<sec<<" "<<th<<endl;
         if(sec==-1){
             cur += to_string(first);
-            findPossibility(a,p1,cur,in+1,n,len+first);
+            if(findPossibility(a,p1,cur,in+1,n,len+first,flag)) return true;
             cur.pop_back();
-            return;
+            return false;
         }
         else if(th==-1){
             string cur1 = to_string(first+sec);
             cur += cur1;
-            findPossibility(a,p1,cur,in+2,n,len+first+sec);
+            if(findPossibility(a,p1,cur,in+2,n,len+first+sec,flag)) return true;
             int len1 = cur1.size();
             while(len1--) cur.pop_back();
             cur1 = to_string(first*10+sec);
             cur += cur1;
-            findPossibility(a,p1,cur,in+2,n,len+first*10+sec);
+            if(findPossibility(a,p1,cur,in+2,n,len+first*10+sec,flag)) return true;
             len1 = cur1.size();
             while(len1--) cur.pop_back();
-            return;
+            return false;
         }
         string cur1 = to_string(first+sec+th);
         cur += cur1;
-        findPossibility(a,p1,cur,in+3,n,len+first+sec+th);
+        if (findPossibility(a,p1,cur,in+3,n,len+first+sec+th,flag)) return true;
         int len1 = cur1.size();
         while(len1--) cur.pop_back();
         cur1 = to_string(first*10+sec+th);
         cur += cur1;
-        findPossibility(a,p1,cur,in+3,n,len+first*10+sec+th);
+        if (findPossibility(a,p1,cur,in+3,n,len+first*10+sec+th,flag)) return true;
         len1 = cur1.size();
         while(len1--) cur.pop_back();
         cur1 = to_string(first+sec*10+th);
         cur += cur1;
-        findPossibility(a,p1,cur,in+3,n,len+first+sec*10+th);
+        if (findPossibility(a,p1,cur,in+3,n,len+first+sec*10+th,flag)) return true;
         len1 = cur1.size();
         while(len1--) cur.pop_back();
         cur1 = to_string(first*100+sec*10+th);
         cur += cur1;
-        findPossibility(a,p1,cur,in+3,n,len+first*100+sec*10+th);
+        if(findPossibility(a,p1,cur,in+3,n,len+first*100+sec*10+th,flag)) return true;
         len1 = cur1.size();
         while(len1--) cur.pop_back();
-        return;
+        return false;
     }
 
     bool isOk(string &a,string &b,int x,int y,int c1 ,int c2,int n,int m){
@@ -130,23 +137,23 @@ class Solution {
 
 public:
     bool possiblyEquals(string a, string b) {
-        unordered_map<int,vector<string>> p1 , p2 ;
+        vector<vector<string>> p1(10000);
         string cur;
-        findPossibility(a,p1,cur,0,a.size(),0);
-        findPossibility(b,p2,cur,0,b.size(),0);
+        findPossibility(a,p1,cur,0,a.size(),0,0);
+        if (findPossibility(b,p1,cur,0,b.size(),0,1)) return true;
         // for(auto &i:p1) for(auto &j:i.second) cout<<j<<" ";
         // cout<<endl;
         // for(auto &i:p2) for(auto &j:i.second) cout<<j<<" ";
-        for(auto &i:p1){
-            if(p2.count(i.first)){
-                for(auto &j:i.second){
-                    for(auto &k:p2[i.first]){
-                        // cout<<j<<" "<<k<<endl;
-                        if(isOk(j,k,0,0,0,0,j.size(),k.size())) return true;
-                    }
-                }
-            }
-        }
+        // for(auto &i:p1){
+        //     if(p2.count(i.first)){
+        //         for(auto &j:i.second){
+        //             for(auto &k:p2[i.first]){
+        //                 // cout<<j<<" "<<k<<endl;
+        //                 if(isOk(j,k,0,0,0,0,j.size(),k.size())) return true;
+        //             }
+        //         }
+        //     }
+        // }
         return false;
     }
 };
