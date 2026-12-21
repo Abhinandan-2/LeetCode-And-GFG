@@ -6,8 +6,8 @@
 | **Tags** | `String`, `Dynamic Programming` |
 | **Language** | cpp |
 | **Runtime** | 21 ms |
-| **Memory** | 18 MB |
-| **Synced** | 2026-12-21T19:04:40.324Z |
+| **Memory** | 18.1 MB |
+| **Synced** | 2026-12-21T19:05:40.207Z |
 
 ## Links
 
