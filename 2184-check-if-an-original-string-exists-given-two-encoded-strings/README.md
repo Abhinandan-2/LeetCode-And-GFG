@@ -5,9 +5,9 @@
 | **Difficulty** | Hard |
 | **Tags** | `String`, `Dynamic Programming` |
 | **Language** | cpp |
-| **Runtime** | 21 ms |
-| **Memory** | 18.1 MB |
-| **Synced** | 2026-12-21T19:05:40.207Z |
+| **Runtime** | 84 ms |
+| **Memory** | 23.6 MB |
+| **Synced** | 2026-12-21T19:12:04.978Z |
 
 ## Links
 
