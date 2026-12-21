@@ -22,13 +22,14 @@ class Solution {
         int first = a[in]-'0' , sec = -1 , th = -1;
         if(in+1<n&&a[in+1]>='0'&&a[in+1]<='9') sec = a[in+1]-'0';
         if(in+2<n&&a[in+2]>='0'&&a[in+2]<='9') th = a[in+2]-'0';
-        if(sec==-1&&th==-1){
+        // cout<<first<<" "<<sec<<" "<<th<<endl;
+        if(sec==-1){
             cur += to_string(first);
             findPossibility(a,p1,cur,in+1,n,len+first);
             cur.pop_back();
             return;
         }
-        if(th==-1){
+        else if(th==-1){
             string cur1 = to_string(first+sec);
             cur += cur1;
             findPossibility(a,p1,cur,in+2,n,len+first+sec);
@@ -92,7 +93,7 @@ class Solution {
                 }
                 int st1 = y;
                 while(y<m&&b[y]>='0'&&b[y]<='9') y++;
-                int num1 = stoi(b.substr(st,y-st1));
+                int num1 = stoi(b.substr(st1,y-st1));
                 c2 += num1;
                 c1 -= min(num,num1);
                 c2 -= min(num,num1);
@@ -130,10 +131,11 @@ class Solution {
 public:
     bool possiblyEquals(string a, string b) {
         unordered_map<int,vector<string>> p1 , p2 ;
-        string cur="";
+        string cur;
         findPossibility(a,p1,cur,0,a.size(),0);
         findPossibility(b,p2,cur,0,b.size(),0);
         // for(auto &i:p1) for(auto &j:i.second) cout<<j<<" ";
+        // cout<<endl;
         // for(auto &i:p2) for(auto &j:i.second) cout<<j<<" ";
         for(auto &i:p1){
             if(p2.count(i.first)){
