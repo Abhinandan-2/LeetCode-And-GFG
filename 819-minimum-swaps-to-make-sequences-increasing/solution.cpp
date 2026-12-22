@@ -9,13 +9,8 @@ public:
                 swp = mn+1;
             }
             else{
-                if((a[i-1]<b[i-1]&&a[i]<b[i])||(a[i-1]>b[i-1]&&a[i]>b[i])){
-                    swp++;
-                }
-                else{
-                    swap(noSwap,swp);
-                    swp++;
-                }
+                if((a[i-1]>b[i-1]&&a[i]<b[i])||(a[i-1]<b[i-1]&&a[i]>b[i])) swap(noSwap,swp);
+                swp++;
             }
         }
         return min(swp,noSwap);
