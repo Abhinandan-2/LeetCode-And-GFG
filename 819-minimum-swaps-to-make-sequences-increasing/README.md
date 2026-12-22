@@ -5,9 +5,9 @@
 | **Difficulty** | Hard |
 | **Tags** | `Array`, `Dynamic Programming` |
 | **Language** | cpp |
-| **Runtime** | 2 ms |
+| **Runtime** | 1 ms |
 | **Memory** | 94.1 MB |
-| **Synced** | 2026-12-22T14:50:47.727Z |
+| **Synced** | 2026-12-22T15:03:33.099Z |
 
 ## Links
 
