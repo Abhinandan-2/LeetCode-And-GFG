@@ -42,7 +42,7 @@ public:
             if(!findIn(a,2,1)) return "";
         }
         sort(a.begin(),a.end(),greater<int>());
-        if(a[0]==0) return "";
+        if(a[0]==0) return "0";
         for(int i=0;i<a.size();i++){
             ans.push_back(a[i]+'0');
         }

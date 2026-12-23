@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Math`, `Dynamic Programming`, `Greedy`, `Sorting` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.3 MB |
-| **Synced** | 2026-12-23T18:14:16.613Z |
+| **Memory** | 8.1 MB |
+| **Synced** | 2026-12-23T18:15:22.848Z |
 
 ## Links
 
