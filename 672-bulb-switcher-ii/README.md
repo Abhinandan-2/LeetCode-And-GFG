@@ -6,8 +6,8 @@
 | **Tags** | `Math`, `Bit Manipulation`, `Depth-First Search`, `Breadth-First Search` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 7.8 MB |
-| **Synced** | 2026-12-25T08:01:30.224Z |
+| **Memory** | 7.7 MB |
+| **Synced** | 2026-12-25T08:02:36.622Z |
 
 ## Links
 
