@@ -19,37 +19,34 @@ class Solution {
         return lsp[n-1];
     }
 
-    void findAns(int first,int second,int &mx,string &ans,string &a,string &b,string &c){
-        if(first+second<mx) return;
+    void findAns(int &mx,string &ans,string &a,string &b,string &c){
+        int bc = findCom(c+"$"+b);
+        string sbc = b;
+        for(int i=bc;i<c.size();i++) sbc.push_back(c[i]);
+        int abc = findCom(sbc+"$"+a);
         string res = a;
-        for(int i=first;i<b.size();i++) res.push_back(b[i]);
-        for(int i=second;i<c.size();i++) res.push_back(c[i]);
-        if(first+second==mx){
+        for(int i=abc;i<sbc.size();i++) res.push_back(sbc[i]);
+        if(res.size()>mx) return;
+        if(res.size()==mx){
             if(ans.size()==0) ans = res;
             else ans = min(ans,res);
-            return ;
+            return;
         }
-        mx = first+second;
+        mx = res.size();
         ans = res;
         return;
     }
 
 public:
     string minimumString(string a, string b, string c) {
-        int ab , ac , ba , bc , ca ,cb , mx = -1;
+        int mx = -1;
         string ans;
-        ab = findCom(b+"$"+a);
-        ac = findCom(c+"$"+a);
-        ba = findCom(a+"$"+b);
-        bc = findCom(c+"$"+b);
-        ca = findCom(a+"$"+c);
-        cb = findCom(b+"$"+c);
-        findAns(ab,bc,mx,ans,a,b,c);
-        findAns(ac,cb,mx,ans,a,c,b);
-        findAns(ba,ac,mx,ans,b,a,c);
-        findAns(bc,ca,mx,ans,b,c,a);
-        findAns(ca,ab,mx,ans,c,a,b);
-        findAns(cb,ba,mx,ans,c,b,a);
+        findAns(mx,ans,a,b,c);
+        findAns(mx,ans,a,c,b);
+        findAns(mx,ans,b,a,c);
+        findAns(mx,ans,b,c,a);
+        findAns(mx,ans,c,a,b);
+        findAns(mx,ans,c,b,a);
         return ans;
     }
 };

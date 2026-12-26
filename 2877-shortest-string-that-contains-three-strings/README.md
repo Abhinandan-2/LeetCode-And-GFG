@@ -6,8 +6,8 @@
 | **Tags** | `String`, `Greedy`, `Enumeration` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.1 MB |
-| **Synced** | 2026-12-26T10:16:22.221Z |
+| **Memory** | 7.9 MB |
+| **Synced** | 2026-12-26T10:19:23.021Z |
 
 ## Links
 
