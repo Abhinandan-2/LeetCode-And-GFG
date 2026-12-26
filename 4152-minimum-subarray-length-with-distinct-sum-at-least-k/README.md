@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Hash Table`, `Sliding Window` |
 | **Language** | cpp |
-| **Runtime** | 1 ms |
-| **Memory** | 8.2 MB |
-| **Synced** | 2026-12-26T11:09:43.855Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8.5 MB |
+| **Synced** | 2026-12-26T11:13:56.473Z |
 
 ## Links
 
