@@ -19,13 +19,14 @@ class Solution {
         return lsp[n-1];
     }
 
-    void findAns(int &mx,string &ans,string &a,string &b,string &c){
+    string createString(string &b,string &c){
         int bc = findCom(c+"$"+b);
         string sbc = b;
         for(int i=bc;i<c.size();i++) sbc.push_back(c[i]);
-        int abc = findCom(sbc+"$"+a);
-        string res = a;
-        for(int i=abc;i<sbc.size();i++) res.push_back(sbc[i]);
+        return sbc;
+    }
+
+    void updateMin(string &res,string &ans,int &mx){
         if(res.size()>mx) return;
         if(res.size()==mx){
             if(ans.size()==0) ans = res;
@@ -34,6 +35,13 @@ class Solution {
         }
         mx = res.size();
         ans = res;
+        return;
+    }
+
+    void findAns(int &mx,string &ans,string &a,string &b,string &c){
+        string sbc = createString(b,c), res = createString(a,sbc) , res1 = createString(sbc,a);
+        updateMin(res,ans,mx);
+        updateMin(res1,ans,mx);
         return;
     }
 
