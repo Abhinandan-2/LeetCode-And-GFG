@@ -1,5 +1,5 @@
 class Solution {
-    int findCom(string a){
+    int findCom(string a,int sz){
         int n = a.size() , len = 0, i=1;
         vector<int> lsp(n,0);
         while(i<n){
@@ -15,12 +15,13 @@ class Solution {
                     i++;
                 }
             }
+            if(lsp[i-1]==sz) return sz;
         }
         return lsp[n-1];
     }
 
     string createString(string &b,string &c){
-        int bc = findCom(c+"$"+b);
+        int bc = findCom(c+"$"+b,c.size());
         string sbc = b;
         for(int i=bc;i<c.size();i++) sbc.push_back(c[i]);
         return sbc;
