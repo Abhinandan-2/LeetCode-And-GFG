@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Hash Table`, `Dynamic Programming`, `Prefix Sum` |
 | **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8.7 MB |
-| **Synced** | 2026-12-31T19:47:10.895Z |
+| **Memory** | 8.4 MB |
+| **Synced** | 2026-12-31T19:49:11.920Z |
 
 ## Links
 
