@@ -7,6 +7,7 @@ class Solution {
 public:
     long long minimumCost(string a) {
         int n = a.size();
+        if(n==1) return 0;
         string a1 = a.substr(0,n/2) , a2 = a.substr(n-(n/2),n/2);
         reverse(a2.begin(),a2.end());
         pair<int,int> first = sameCost(a1) , second = sameCost(a2);
