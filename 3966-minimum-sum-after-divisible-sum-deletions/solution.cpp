@@ -9,11 +9,9 @@ public:
         for(int i=0;i<n;i++){
             sum = (sum+a[i])%k;
             if(m[sum]>0){
-                while(!s.empty()&&m[sum]>0){
-                    val = s.top().second;
+                while(!s.empty()&&s.top().second!=sum){
+                    m[s.top().second]--;
                     s.pop();
-                    m[val]--;
-                    if(val==sum) break;
                 }
             }
             else{
