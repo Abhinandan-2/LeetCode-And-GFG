@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Dynamic Programming`, `Matrix` |
 | **Language** | cpp |
-| **Runtime** | 558 ms |
-| **Memory** | 59 MB |
-| **Synced** | 2026-12-31T17:04:54.639Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8.3 MB |
+| **Synced** | 2026-12-31T17:06:12.681Z |
 
 ## Links
 
