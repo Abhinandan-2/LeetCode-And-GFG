@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Hash Table`, `Dynamic Programming`, `Prefix Sum` |
 | **Language** | cpp |
-| **Runtime** | 0 ms |
-| **Memory** | 8.4 MB |
-| **Synced** | 2026-12-31T19:49:11.920Z |
+| **Runtime** | 1511 ms |
+| **Memory** | 526.6 MB |
+| **Synced** | 2027-01-01T11:35:48.101Z |
 
 ## Links
 

@@ -1,30 +1,34 @@
 class Solution {
 public:
     long long minArraySum(vector<int>& a, int k) {
-        int n = a.size();
-        long long ans ;
-        vector<long long> sum(n,0);
-        unordered_map<int,pair<int,int>> m;
-        m[0] = {-1,-1};
-        sum[0] = a[0];
-        if(m.count(sum[0]%k))  m[sum[0]%k].second = 0 ;
-        else m[sum[0]%k] = {0,0};
-        for(int i=1;i<n;i++){
-            sum[i] = sum[i-1]+a[i];
-            if(m.count(sum[i]%k)) m[sum[i]%k].second = i ;
-            else m[sum[i]%k] = {i,i};
+        int n = a.size() ;
+        long long cur =0 , ans = 0;
+        unordered_map<int,int> m  , en;
+        vector<vector<int>> in;
+        unordered_map<int,long long> val;
+        vector<long long> sum(n+1);
+        m[0] = -1;
+        sum[0] = 0;
+        for(int i=1;i<=n;i++) sum[i] = sum[i-1]+a[i-1];
+        for(int i=0;i<n;i++){
+            cur = (cur+a[i])%k;
+            if(m.count(cur)){
+                in.push_back({m[cur]+1,0});
+                in.push_back({i,1});
+                en[i] = m[cur]+1;
+            }
+            m[cur] = i;
         }
-        ans = sum[n-1];
-        for(auto &i:m){
-            if(i.first==0){
-                if(i.second.second!=-1)
-                ans = min(ans,sum[n-1]-sum[i.second.second]);
+        sort(in.begin(),in.end());
+        for(int i=0;i<in.size();i++){
+            if(in[i][1]==0){
+                val[in[i][0]] = ans;
             }
             else{
-                if(i.second.first!=i.second.second)
-                ans = min(ans,sum[i.second.first]+sum[n-1]-sum[i.second.second]);
+                cur = sum[in[i][0]+1]-sum[en[in[i][0]]] + val[en[in[i][0]]];
+                ans = max(ans,cur);
             }
         }
-        return ans;
+        return sum[n]-ans;
     }
 };
